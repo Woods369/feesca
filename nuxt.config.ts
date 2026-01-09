@@ -1,9 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   ssr: true,
-  modules: [
-
-  ],
+  modules: ['@nuxtjs/tailwindcss',  '@nuxt/fonts'],
   nitro: {
     preset: 'vercel-static'
   },
