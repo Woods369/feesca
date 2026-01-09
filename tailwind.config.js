@@ -18,4 +18,10 @@ export default {
     },
   },
   plugins: [],
+  // Ensure CSS isn't purged
+  safelist: [
+    {
+      pattern: /.*/
+    }
+  ]
 }
